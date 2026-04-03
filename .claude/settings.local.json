@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import json; nb=json.load\\(open\\('credit_scoring_model.ipynb', encoding='utf-8'\\)\\); [print\\(c['source']\\) for c in nb['cells'] if '파생 변수 생성' in ''.join\\(c['source']\\) and c['cell_type']=='code']\")",
+      "Bash(python -c ':*)"
+    ]
+  }
+}
